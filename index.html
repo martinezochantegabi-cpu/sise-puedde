@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/fc962e391d.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./CSS/content.css">
+    <link rel="stylesheet" href="./CSS/estilonaval.css">
+</head>
+
+<body>
+    
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn">
+            <i class="fas fa-bars"></i>
+        </label>
+        <a href="" class="enlace">
+            <img src="../imagenes/Warner_Bros._Pictures_2023_(Alt).svg" class="navbar-logo" style="height:35px; width:auto;" alt="Logo">
+        </a>
+        <ul>
+            <li>
+                <i class="fa-solid fa-house"></i>
+                <a href="#" onclick="cargarPagina('/paginas/inicio.html')">inicio</a>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-address-card"></i>
+                <a href="#" onclick="cargarPagina('/paginas/nosotros.html')">nosotros</a>
+            </li>
+
+            <li>
+                <i class="fa-brands fa-servicestack"></i>
+                <a href="#" onclick="cargarPagina('/paginas/contactos.html')">contactos</a>
+            </li>
+
+            <li>
+                <i class="fa-brands fa-windows"></i>
+                <a href="#" onclick="cargarPagina('/paginas/servicios.html')">servicios</a>
+            </li>
+
+            <li>
+                <i class="fa-solid fa-phone"></i>
+                <a href="#" onclick="cargarPagina('paginas/productos.html')">productos</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="Contenido" id="contenido">
+        <!-- Aquí se cargará el contenido de las páginas -->
+    </div>
+    
+    <footer>
+        Espacio para redes sociales, enlaces y otros.....
+    </footer>
+
+<script src="./js/java.js"></script>
+</body>
+</html>
